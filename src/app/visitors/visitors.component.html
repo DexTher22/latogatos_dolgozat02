@@ -1,1 +1,23 @@
-<p>visitors works!</p>
+<h2 class="text-center mb-5 mt-3">Látogatók</h2>
+<table class="table table-striped">
+  <thead>
+    <tr>
+      <th>Név</th>
+      <th>Megye</th>
+      <th>Terület (km²)</th>
+      <th>Népesség (fő)</th>
+      <th>Népsűrűség (fő/km²)</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (settlement of settlements; track settlement.name) {
+      <tr>
+        <td>{{ settlement.name }}</td>
+        <td>{{ settlement.county }}</td>
+        <td>{{ settlement.area }}</td>
+        <td>{{ settlement.population }}</td>
+        <td>{{ settlement.density }}</td>
+      </tr>
+    }
+  </tbody>
+</table>

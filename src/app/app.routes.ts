@@ -1,11 +1,12 @@
 import { Routes } from '@angular/router';
 import { HomeComponent } from './home/home.component';
 import { AboutComponent } from './about/about.component';
+import { VisitorsComponent } from './visitors/visitors.component';
 
 export const routes: Routes = [
     {path: '', component: HomeComponent},
     {path: 'home', component: HomeComponent},
     {path: 'about', component: AboutComponent},
-    {path: 'visitors', component: HomeComponent}
+    {path: 'visitors', component: VisitorsComponent}
 
 ];
